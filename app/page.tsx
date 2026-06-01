@@ -12,6 +12,7 @@ export default function Home() {
       description: 'Сервис анализа популярности новостей с помощью API.',
       tech: 'JavaScript, API, Webpack',
       link: 'https://github.com/Atichka/NewsAnalyzer',
+      demo: 'https://atichka.github.io/NewsAnalyzer',
     },
     {
       title: 'Messenger',
